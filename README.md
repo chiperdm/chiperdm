@@ -59,5 +59,6 @@
 ## Контакты
 
 - **Telegram:** [@darumenchik](https://t.me/darumenchik)
+- **Telegram-канал:** [@darumen_lab](https://t.me/darumen_lab)
 - **Email:** [darumen@proton.me](mailto:darumen@proton.me)
 - **DM Labs:** [dmlabs.pages.dev](https://dmlabs.pages.dev)
