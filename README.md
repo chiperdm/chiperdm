@@ -1,12 +1,18 @@
 # Darumen — Mobile & Full-Stack Developer
 
-Разрабатываю нативные Android-приложения и веб-продукты в рамках **DM Labs**. Прохожу весь цикл сам — от идеи и UI до архитектуры, бэкенда, локального тестирования и релиза.
+Разрабатываю нативные Android-приложения, AI-инструменты и веб-продукты в рамках **DM Labs**. Прохожу весь цикл сам — от идеи и UI до архитектуры, нативного слоя, локального тестирования и релиза.
 
 Фокус на скорости работы, минималистичном интерфейсе без визуального шума и понятной архитектуре, которую реально поддерживать.
 
 ---
 
 ## Активные проекты
+
+### LocalForge (`v0.1.0-beta`)
+Локальный запуск и работа с LLM-моделями (GGUF) прямо на Android-устройстве без облака (`arm64-v8a`).
+- **Функционал:** CPU-инференс через `llama.cpp` по JNI, безопасный стриминг токенов с буферизацией UTF-8 (`jbyteArray` + `StreamingUtf8Decoder`), загрузка моделей через WorkManager и импорт `.gguf` с валидацией заголовков, контроль нагрева (`ThermalGuard`), встроенное превью HTML/веб-вывода (`WebView`) и подписанная release-сборка с R8.
+- **Стек:** Kotlin, Jetpack Compose, C++, JNI, `llama.cpp`, Room, WorkManager, DataStore, R8.
+- **Релиз:** `LocalForge-v0.1.0-beta-arm64.apk` · [Репозиторий](https://github.com/chiperdm/localforge)
 
 ### Sair
 Голосовой ввод и AI-обработка речи поверх любых приложений на Android.
@@ -37,12 +43,12 @@
 
 | Направление | Технологии |
 | :--- | :--- |
-| **Языки** | Kotlin, TypeScript, JavaScript, Dart |
-| **Mobile** | Android (Jetpack Compose, AccessibilityService, Room), Flutter (BLoC / Cubit) |
+| **Языки** | Kotlin, C++, TypeScript, JavaScript, Dart |
+| **Mobile & Native** | Android (Jetpack Compose, JNI, `AccessibilityService`, Room, WorkManager, DataStore), Flutter (BLoC / Cubit) |
+| **AI & On-Device** | `llama.cpp` (GGUF, `arm64-v8a`), Groq API (Whisper, LLM) |
 | **Web** | Next.js, React, Tailwind CSS |
 | **Backend & Data** | Node.js, Supabase, PostgreSQL, SQLite, REST API, WebSockets, SSE |
-| **AI & APIs** | Groq API (Whisper, LLM) |
-| **Инструменты** | Git, Linux, Android Studio, Figma |
+| **Инструменты** | Git, R8 / ProGuard, Android Studio, Linux, Windows, Figma |
 
 ---
 
