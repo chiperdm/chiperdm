@@ -8,11 +8,11 @@
 
 ## Активные проекты
 
-### LocalForge (`v0.1.0-beta`)
+### LocalForge (`v0.1.1-beta`)
 Локальный запуск и работа с LLM-моделями (GGUF) прямо на Android-устройстве без облака (`arm64-v8a`).
-- **Функционал:** CPU-инференс через `llama.cpp` по JNI, безопасный стриминг токенов с буферизацией UTF-8 (`jbyteArray` + `StreamingUtf8Decoder`), загрузка моделей через WorkManager и импорт `.gguf` с валидацией заголовков, контроль нагрева (`ThermalGuard`), встроенное превью HTML/веб-вывода (`WebView`) и подписанная release-сборка с R8.
+- **Функционал:** CPU-инференс через `llama.cpp` по JNI, безопасный стриминг токенов с буферизацией UTF-8 (`jbyteArray` + `StreamingUtf8Decoder` с фиксом утечек локальных ссылок), живой бейдж скорости (`tok/s` и число токенов), очистка недокачанных `.part` файлов в один тап, загрузка моделей через WorkManager и импорт `.gguf` с валидацией заголовков, контроль нагрева (`ThermalGuard`), встроенное превью HTML/веб-вывода (`WebView`) и подписанная release-сборка с R8.
 - **Стек:** Kotlin, Jetpack Compose, C++, JNI, `llama.cpp`, Room, WorkManager, DataStore, R8.
-- **Релиз:** `LocalForge-v0.1.0-beta-arm64.apk` · [Репозиторий](https://github.com/chiperdm/localforge)
+- **Релиз:** `LocalForge-v0.1.1-beta-arm64.apk` · [Репозиторий](https://github.com/chiperdm/localforge)
 
 ### Sair
 Голосовой ввод и AI-обработка речи поверх любых приложений на Android.
